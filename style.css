@@ -582,3 +582,779 @@ body {
         width: 100%;
     }
 }
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+:root {
+    --primary-green: #22b14c;
+    --dark-green: #18963d;
+    --text-dark: #1a1a1a;
+    --text-muted: #666666;
+    --bg-page: #ffffff;
+    --bg-start: #e2e2e2;
+    --bg-stat: #f4f4f4;
+    --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-page);
+    color: var(--text-dark);
+    padding: 24px 16px 48px;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+
+/* ==============================
+   NAVBAR
+============================== */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #ffffff;
+    padding: 14px 32px;
+    border-radius: 50px;
+    border: 1px solid #eeeeee;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    color: #222222;
+    text-decoration: none;
+}
+
+.navbar-brand span {
+    color: var(--primary-green);
+}
+
+.navbar-nav .nav-link {
+    color: var(--text-dark);
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: var(--primary-green);
+}
+
+.navbar-nav .dropdown-menu {
+    min-width: 160px;
+    margin-top: 8px;
+    padding: 8px 0;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.10);
+    background: white;
+}
+
+.navbar-nav .dropdown-item {
+    padding: 10px 16px;
+    color: var(--text-dark);
+}
+
+.navbar-nav .dropdown-item:hover {
+    background: #f1f8f3;
+    color: var(--primary-green);
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.btn {
+    padding: 8px 24px;
+    border-radius: 25px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-decoration: none;
+}
+
+.btn-login {
+    background: #ffffff;
+    color: var(--text-dark);
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.btn-login:hover {
+    background: #f7f7f7;
+    color: var(--text-dark);
+}
+
+.btn-signup {
+    background: var(--primary-green);
+    color: #111111;
+    border: 1px solid var(--primary-green);
+}
+
+.btn-signup:hover {
+    background: var(--dark-green);
+    color: #ffffff;
+}
+
+
+/* ==============================
+   CARROSSEL
+============================== */
+
+.banner-section {
+    margin-bottom: 24px;
+}
+
+.carousel {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+}
+
+.carousel-track {
+    display: flex;
+    width: 100%;
+    transition: transform 0.5s ease-in-out;
+}
+
+.carousel-slide {
+    min-width: 100%;
+    flex: 0 0 100%;
+}
+
+.carousel-slide img {
+    width: 100%;
+    height: 450px;
+    display: block;
+    object-fit: cover;
+    object-position: center 32%;
+}
+
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    color: #111111;
+    font-size: 1.8rem;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 10px 16px;
+    z-index: 10;
+    transition: opacity 0.2s, transform 0.2s;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.7);
+}
+
+.carousel-btn:hover {
+    transform: translateY(-50%) scale(1.15);
+}
+
+.carousel-btn.prev {
+    left: 10px;
+}
+
+.carousel-btn.next {
+    right: 10px;
+}
+
+.carousel-dots {
+    position: absolute;
+    bottom: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+    z-index: 10;
+}
+
+.dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.5);
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.dot.active {
+    background-color: #ffffff;
+    transform: scale(1.15);
+}
+
+
+/* ==============================
+   DASHBOARD
+============================== */
+
+.dashboard-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.top-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.bottom-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.65fr;
+    gap: 20px;
+}
+
+.card {
+    border: 1px solid #000000;
+    border-radius: 16px;
+    padding: 22px 24px;
+}
+
+.card-white {
+    background-color: #ffffff;
+    border: 1px solid #000000;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+    overflow: hidden;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: -22px -24px 18px;
+    padding: 0 24px;
+    height: 90px;
+    background-color: #f4f4f4;
+    border-bottom: 1px solid #cccccc;
+    border-radius: 16px 16px 0 0;
+    box-sizing: border-box;
+}
+
+.card h3 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.link-green {
+    font-size: 0.78rem;
+    color: var(--primary-green);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.link-green:hover {
+    text-decoration: underline;
+}
+
+.card-green {
+    background-color: var(--primary-green);
+    color: #111111;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 4px 14px rgba(34, 177, 76, 0.25);
+}
+
+.card-subtitle {
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.big-stat {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin: 8px 0 14px;
+    line-height: 1;
+}
+
+.progress-bar-bg {
+    width: 100%;
+    height: 12px;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.progress-bar-bg.light {
+    background-color: rgba(255, 255, 255, 0.35);
+}
+
+.progress-bar-fill.white {
+    height: 100%;
+    background-color: #eaeaea;
+    border-radius: 999px;
+}
+
+.card-footer-text {
+    font-size: 0.85rem;
+    margin-top: 16px;
+    font-weight: 500;
+}
+
+
+/* ==============================
+   ESTATĆ¨STICAS
+============================== */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.stat-box {
+    background-color: var(--bg-stat);
+    border-radius: 10px;
+    padding: 10px 14px;
+}
+
+.stat-label {
+    display: block;
+    font-size: 0.72rem;
+    color: #444444;
+    margin-bottom: 4px;
+}
+
+.stat-value-row {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+}
+
+.stat-value-row strong {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #111111;
+}
+
+.stat-value-row small {
+    font-size: 0.75rem;
+    color: #777777;
+}
+
+
+/* ==============================
+   CONQUISTAS
+============================== */
+
+.badges-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    justify-items: center;
+    align-items: center;
+    padding-top: 4px;
+}
+
+.badge-circle {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background-color: black;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.badge-circle:hover {
+    transform: scale(1.06);
+    background-color: #d5d5d5;
+}
+
+
+/* ==============================
+   OBJETIVO
+============================== */
+
+.objective-card,
+.today-workout-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.objective-card h3 {
+    margin-bottom: 14px;
+}
+
+.objective-body {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.objective-icon-box {
+    width: 54px;
+    height: 54px;
+    border: 1.5px solid #999999;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.objective-info {
+    flex: 1;
+}
+
+.objective-info p {
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.objective-progress-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.progress-bar-bg.gray {
+    background-color: #e0e0e0;
+    height: 10px;
+}
+
+.progress-bar-fill.green {
+    height: 100%;
+    background-color: var(--primary-green);
+    border-radius: 999px;
+}
+
+.fraction {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+
+/* ==============================
+   TREINO DE HOJE
+============================== */
+
+.today-workout-card h3 {
+    margin-bottom: 14px;
+}
+
+.workout-banner {
+    background-color: var(--primary-green);
+    border-radius: 12px;
+    padding: 14px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.workout-details h4 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #111111;
+    margin-bottom: 4px;
+}
+
+.workout-details p {
+    font-size: 0.82rem;
+    color: #1a1a1a;
+}
+
+.btn-ver-mais {
+    background-color: rgba(255, 255, 255, 0.25);
+    color: #ffffff;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 0.82rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-ver-mais:hover {
+    background-color: rgba(255, 255, 255, 0.4);
+}
+
+
+
+.footer {
+    background-color: #000000;
+    color: #ffffff;
+
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+
+    margin-top: 50px;
+    padding: 45px 30px 25px;
+}
+
+
+
+.footer-container {
+    max-width: 1140px;
+    width: 100%;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1.1fr 1.2fr 0.8fr 1fr;
+    gap: 40px;
+
+    padding-bottom: 45px;
+}
+
+
+
+.footer-brand {
+    border-right: 1px solid #777777;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.footer-logo {
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: 700;
+    text-decoration: none;
+    width: fit-content;
+}
+
+.footer-logo span {
+    color: var(--primary-green);
+}
+
+.footer-logo:hover {
+    color: #ffffff;
+}
+
+.footer-brand p {
+    color: #aaaaaa;
+    font-size: 17px;
+    margin-top: 8px;
+}
+
+
+
+.footer-column h3 {
+    color: var(--primary-green);
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 7px;
+}
+
+.footer-column ul li a {
+    color: #cccccc;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.footer-column ul li a:hover {
+    color: var(--primary-green);
+}
+
+
+.footer-social {
+    display: flex;
+    align-items: center;
+    gap: 19px;
+    flex-wrap: wrap;
+}
+
+.footer-social a {
+    color: #ffffff;
+    font-size: 25px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.footer-social a:hover {
+    color: var(--primary-green);
+    transform: translateY(-4px);
+}
+
+
+
+.footer-bottom {
+    max-width: 1140px;
+    margin: 0 auto;
+
+    border-top: 1px solid #777777;
+
+    padding-top: 25px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #cccccc;
+    font-size: 12px;
+    margin: 0;
+}
+
+
+
+
+@media (max-width: 960px) {
+
+    .top-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .bottom-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        border-radius: 20px;
+        text-align: center;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px;
+    }
+
+    .footer-brand {
+        border-right: none;
+        border-bottom: 1px solid #555555;
+        padding-bottom: 20px;
+    }
+
+}
+
+
+
+
+@media (max-width: 991px) {
+
+    .nav-buttons {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 12px;
+        margin-top: 15px;
+        width: 100%;
+    }
+
+}
+
+
+
+@media (max-width: 540px) {
+
+    body {
+        padding: 16px 12px 30px;
+    }
+
+    .navbar {
+        padding: 12px 18px;
+    }
+
+    .carousel {
+        height: 200px;
+    }
+
+    .carousel-slide img {
+        height: 200px;
+    }
+
+    .workout-banner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .btn-ver-mais {
+        width: 100%;
+        text-align: center;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer {
+        margin-top: 35px;
+        padding: 35px 25px 20px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding-bottom: 30px;
+    }
+
+    .footer-brand {
+        border-right: none;
+        border-bottom: 1px solid #555555;
+        padding-bottom: 25px;
+    }
+
+    .footer-logo {
+        font-size: 27px;
+    }
+
+    .footer-brand p {
+        font-size: 15px;
+    }
+
+    .footer-column h3 {
+        font-size: 17px;
+    }
+
+    .footer-column ul li a {
+        font-size: 15px;
+    }
+
+    .footer-social {
+        gap: 23px;
+    }
+
+    .footer-social a {
+        font-size: 24px;
+    }
+
+    .footer-bottom {
+        padding-top: 20px;
+    }
+
+    .footer-bottom p {
+        font-size: 11px;
+        line-height: 1.6;
+    }
+
+}
