@@ -51,6 +51,10 @@ body {
     
 }
 
+.navbar .nav-link {
+    color: #000000 !important;
+}
+
 .navbar .logo,
 .navbar .logo:link,
 .navbar .logo:visited,
@@ -94,7 +98,7 @@ body {
     border: none;
     border-radius: 10px;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.10);
-    background: white;
+    background: black;
 }
 
 .nav-links .dropdown-item {
