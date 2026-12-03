@@ -619,9 +619,6 @@ body {
 }
 
 
-/* ==============================
-   NAVBAR
-============================== */
 
 .navbar {
     display: flex;
@@ -718,9 +715,6 @@ body {
 }
 
 
-/* ==============================
-   CARROSSEL
-============================== */
 
 .banner-section {
     margin-bottom: 24px;
@@ -805,9 +799,6 @@ body {
 }
 
 
-/* ==============================
-   DASHBOARD
-============================== */
 
 .dashboard-content {
     display: flex;
@@ -915,9 +906,6 @@ body {
 }
 
 
-/* ==============================
-   ESTATĆ¨STICAS
-============================== */
 
 .stats-grid {
     display: grid;
@@ -956,9 +944,6 @@ body {
 }
 
 
-/* ==============================
-   CONQUISTAS
-============================== */
 
 .badges-grid {
     display: grid;
@@ -982,10 +967,6 @@ body {
     background-color: #d5d5d5;
 }
 
-
-/* ==============================
-   OBJETIVO
-============================== */
 
 .objective-card,
 .today-workout-card {
@@ -1047,9 +1028,7 @@ body {
 }
 
 
-/* ==============================
-   TREINO DE HOJE
-============================== */
+
 
 .today-workout-card h3 {
     margin-bottom: 14px;
